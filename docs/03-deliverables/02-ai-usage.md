@@ -16,7 +16,7 @@ elsayed elmandouh - 20596379
 
 ## how ai was used
 
-### 1. code assistance (permitted)
+### 1. code assistance
 
 ai was used to help with the following coding tasks:
 
@@ -26,7 +26,7 @@ ai was used to help with the following coding tasks:
 
 the core assignment code (gridworld mdp, linear system solver, value iteration, policy iteration) was written by me   
 
-### 2. report editing (permitted)
+### 2. report editing
 
 ai was used to edit and format the report document:
 
@@ -35,7 +35,7 @@ ai was used to edit and format the report document:
 
 all ideas, technical content, interpretations of results, and convergence analysis in report were original work were written by me
 
-### 3. documentation and readme (permitted)
+### 3. documentation and readme
 
 ai was used to format the readme and project documentation:
 
@@ -43,21 +43,15 @@ ai was used to format the readme and project documentation:
 - organizing the project tree
 - formatting setup instructions
 
-### 4. what ai was not used for
-
-- generating the gridworld environment class
-- implementing value iteration or policy iteration algorithms
-- implementing the linear system solver
-- generating ideas for convergence analysis
-- generating the problem solution or theoretical explanations
+all tables, results, and  visualizations were written by me
 
 ---
 
 ## statement
 
 1. all core implementation code (gridworld mdp, linear solver, value iteration, policy iteration) were written by me
-2. ai was used only for formatting, editing, and peripheral tooling 
-3. all ideas, analysis, and results in the report were written by me
+2. all ideas, analysis, and results in the report were written by me
+3. ai was used only for formatting, editing, and peripheral tooling 
 
 ---
 
