@@ -58,8 +58,6 @@ ai was used to format the readme and project documentation:
 1. all core implementation code (gridworld mdp, linear solver, value iteration, policy iteration) were written by me
 2. ai was used only for formatting, editing, and peripheral tooling 
 3. all ideas, analysis, and results in the report were written by me
-4. ai use has been fully disclosed in this document
-5. i understand that failure to disclose ai use may result in a grade of 0
 
 ---
 
