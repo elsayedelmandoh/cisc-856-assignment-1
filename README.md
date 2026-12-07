@@ -1,6 +1,6 @@
 # CISC 856 Assignment 1: Implementing and Analyzing a Basic RL Algorithm
 
-Elsayed Elmandouh - 20596379 - CISC 856 Assignment 1 - Reinforcement Learning - Queen's University
+Elsayed Elmandoh - 20596379 - CISC 856 Assignment 1 - Reinforcement Learning - Queen's University
 
 ## Table of Contents
 
