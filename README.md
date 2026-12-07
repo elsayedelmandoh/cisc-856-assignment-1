@@ -127,4 +127,4 @@ cisc-856-assignment-1/
 
 ## Author
 
-Elsayed Elmandoh - AI Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
