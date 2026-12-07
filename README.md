@@ -129,8 +129,8 @@ cisc-856-assignment-1/
 ![policy iteration](docs/02-results/pi_gamma0.95_noise0.0.png)
 ![optimal policy](docs/02-results/optimal_policy_gamma0.95.png)
 
-## author
+## Author
 
-elsayed elmandoh - nlp engineer
+developed by
 
-* connect on linkedin and x - [linktree](https://linktr.ee/elsayedelmandoh)
+* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
